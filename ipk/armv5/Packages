@@ -1,0 +1,26 @@
+Package: kmvpn
+Version: 0.4.4
+Depends: libc, kmod-tun, ca-bundle
+Source: https://github.com/p84183/km-openwrt
+Section: net
+Architecture: all
+Installed-Size: 8119564
+Maintainer: km-openwrt
+Description: KM VPN client for OpenWrt (armv5: arm_arm926ej-s,arm_xscale,armv5/v6 舊機)
+Filename: kmvpn_0.4.4_armv5.ipk
+Size: 3355188
+SHA256sum: de5cd23fa2fdde8e17889dfde0550252e2ac01888f288c92be9b8f5392f78a5e
+
+Package: luci-app-kmvpn
+Version: 0.4.4
+Depends: luci-base
+Source: https://github.com/p84183/km-openwrt
+Section: luci
+Architecture: all
+Installed-Size: 148296
+Maintainer: km-openwrt
+Description: LuCI page for KM VPN
+Filename: luci-app-kmvpn_0.4.4_all.ipk
+Size: 87573
+SHA256sum: 1e5b8dc38dd9fd16916b657cd401e093c8a46fa707389249ce07fa7f6a3a38f9
+
